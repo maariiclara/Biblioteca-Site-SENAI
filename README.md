@@ -29,8 +29,6 @@ A proposta do projeto foi desenvolver uma interface organizada e intuitiva, apli
 
 ## 💻 Tecnologias Utilizadas
 
-## 💻 Tecnologias Utilizadas
-
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>

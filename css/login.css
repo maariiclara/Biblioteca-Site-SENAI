@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: "Parkinsans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  height: 100%;
+  width: 100%;
+  background-color: #e4d5ab;
+}
+
+header{
+  font-family: "Parkinsans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+main{
+  font-family: "Parkinsans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+h2{
+  margin-left: 125px;
+}
+
+form{
+  margin-top: 50px;
+}
+
+#buttoncenter, #buttoncenter1{
+  margin-top: 50px;
+}
+
+#buttoncenter{
+    margin-right: 20px;
+}
+
+.mb-3{
+  width: 350px;
+  height: 60px;
+  margin-left: 170px;
+  padding-top: 30px;
+}
+
+.contatenarimg{
+  position: relative;
+}
+
+#contatenarimg{
+  position: absolute;
+  z-index: 1;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0 auto;
+  text-align: center;
+  align-items: center;
+  width: 75%;
+  
+}
+
+button a{
+  color: white;
+  text-decoration: none;
+}
+
+.idheader{
+  position: fixed;
+  width: 100%;
+  z-index: 1000000000000;
+}
+
+
+.header {
+  background-color: #fdd5c1;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.header a {
+  color: #333;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: 0.7s;
+}
+
+.header a:hover {
+  background-color: #f9accb;
+  transition: 0.7s;
+}
+
+main{
+  background-color: #fff4e3;
+}
+
+#idimg{
+    width: 40%;
+  }
+  
+  .logindiv{
+    padding: 55px 0px;
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    background-color: #fff4e3;
+  }
+  
+  .logindiv img{
+    width: 550px;
+    height: 500px;
+    align-items: center;
+    margin: 0 auto;
+    display: block;
+  }
+
+/** RODAPE**/
+
+.footer {
+	background-color: #DAC9A8;
+  display: flex;
+  justify-content: center;
+}
+
+.footer p{
+  color: black;
+  margin: 50px;
+}
+
+.footer h4{
+  margin: 50px;
+}
+
+.footer img{
+  width: 100px;
+  height: 100px;
+  margin-top: 150px;
+  margin-right: 75px;
+}
+
+.footer svg{
+  margin: 0px 5px;
+}
+
+
+
+#mensagemLogin {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 16px;
+  color: red;
+}
+
+.signup-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.signup-link a {
+  text-decoration: none;
+  color: #007BFF;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.signup-link a:hover {
+  color: #0056b3;
+}
+
+h2 {
+  color: #d3bb84;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="email"],
+input[type="password"] {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px;
+  background-color: #d3bb84;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #d3bb84;
+}
+
+.container{
+  width: 50%;
+}
+
+.container h2{
+  align-items: center;
+  margin-right: 150px;
+  color: #007BFF;
+}

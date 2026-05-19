@@ -1,0 +1,395 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho fixo */
+.idheader{
+  position: fixed;
+  width: 100%;
+}
+
+body{
+  height: 100%;
+  width: 100%;
+  background-color: #fff4e3;
+  font-family: "Parkinsans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.header {
+  background-color: #fdd5c1;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.header a {
+  color: #333;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: 0.7s;
+}
+
+.header a:hover {
+  background-color: #f9accb;
+  transition: 0.7s;
+}
+
+/* Rodapé */
+
+.footer {
+	background-color: hsl(60, 68%, 85%);
+	color: hsla(0, 95%, 37%, 0.829);
+	padding: 10px;
+	text-align: center;
+	clear: both;
+  
+}
+
+.footer a {
+	color: #000000;
+	text-decoration: none;
+	margin: 10px;
+}
+
+header{
+    margin-bottom: 200px;
+    z-index: 1000;
+}
+
+/* Barra de pesquisa */
+
+.aside{
+    padding-top: 75px;
+    width: 100%;
+}
+
+.aside div{
+    text-align: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+#divlupa{
+    background-color: #E0EEEE;
+    border: solid 2px #b9eaec;
+    border-radius: 10px;
+    width: 300px;
+    height: 32px;
+    display: flex;
+}
+
+#textodebusca{
+    float: left;
+    background-color: transparent;
+    padding-left: 5px;
+    font-size: 18px;
+    border: none;
+    height: 32px;
+    width: 191px;
+}
+
+#Botãodebusca{
+    border: none;
+    float: left;
+    height: 32px;
+    border-radius: 0px 7px 7px 0px;
+    width: 70%;
+    font-weight: bold;
+    background: #95dddd;
+}
+
+#divlupa img{
+    float: left;
+    width: 20px;
+    height: 20px;
+    margin-top: 5px;
+    margin-left: 2px;
+}
+
+
+/* Imagem convidativa */
+
+.comeco{
+    display: flex;
+    width: 100%;
+}
+
+.comeco a{
+    text-decoration: none;
+}
+
+.comeco img{
+    margin-left: 45px;
+    width: 25%;
+}
+
+.comeco div img{
+    width: 60%;
+    padding-top: 40px;
+    border-radius: 10px;
+}
+
+.comeco p{
+    color: #f32537;
+    margin-left: 50px;
+    transition: 0.8s;
+}
+
+.comeco p:hover, .livrosdiv p:hover{
+    color: #ff8c44;
+    transition: 0.8s;
+}
+
+/* Livros */
+
+.livros{
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    align-items: center;
+}
+
+.livrosdiv{
+    display: flex;
+    justify-content: center;
+}
+
+.livrosdiv img{
+    width: 50%;
+    box-shadow: 8px 8px 20px rgb(0, 0, 5);
+    border-radius: 5px;
+}
+
+#livrotamanho1{
+    width: 28%;
+}
+
+#livrotamanho2{
+    width: 80%;
+}
+
+.livrosdiv a{
+    text-decoration: none;
+}
+
+.livrosdiv p{
+    margin-bottom: 35px;
+    color: #f32537;
+    font-size: 18px;
+    margin-left: 25px;
+    margin-top: 5px;
+    transition: 0.6s;
+}
+
+.divtitlle{
+    margin-top: 25px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #f32537;
+    font-size: large;
+}
+
+.divtitlle1{
+    margin-top: 25px;
+    text-align: center;
+    color: #f32537;
+    font-size: 22px;
+}
+
+.titulospan{
+    color: #ffc544;
+}
+
+@media (max-width: 600px) {
+    /* Estilo para telas menores que 600px */
+    nav ul li {
+        display: block; /* Muda os itens da lista para o modo bloco */
+        width: 100%;
+
+    }
+
+    main{
+        flex-direction: column; /* Alinha os itens do main verticalmente */
+    }
+
+    .idheader{
+        position: absolute;
+    }
+
+    header a{
+        font-size: 12px;
+    }
+
+    .aside {
+        flex: 1; /* Permite que a barra lateral ocupe o espaço restante */
+    }
+   
+    .divtitlle1{
+        font-size: medium;
+    }
+
+    .comeco{
+        flex-direction: column;
+    }
+
+    .comeco img{
+        margin: 0 auto;
+        width: 70%;
+    }
+
+    .comeco div{
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+
+.diamante img{
+    z-index: 0;
+    transition: transform 0.5s; 
+    transition: 0.8s;
+    background-size: 1s;
+    transform: translateX(10px); scale: 1.0;
+}
+
+.diamante img:hover{
+    transform: translateX(10px); scale: 1.05;
+    transition: 0.5s; 
+    z-index: 0;
+}
+
+
+
+.carrousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin: 50px auto;
+    width: 99%;
+    max-width: 2000px;
+  }
+  
+  .carrousel-container {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+    overflow-x: hidden;
+  }
+
+  .carrousel-container1 {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+    overflow-x: hidden;
+  }
+
+  .carrousel-container2 {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+    overflow-x: hidden;
+  }
+
+  .carrousel-container3 {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+    overflow-x: hidden;
+  }
+  
+  .carrousel-item {
+    flex: 0 0 auto;
+    width: 350px;
+    margin-right: 20px;
+  }
+  
+  .carrousel-item img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Botões de navegação */
+  .button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 1;
+    font-size: 24px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .button:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  
+  #prev {
+    left: 10px;
+  }
+  
+  #next {
+    right: 10px;
+  }
+
+  #preve {
+    left: 10px;
+  }
+  
+  #nexte {
+    right: 10px;
+  }
+
+  #prevo {
+    left: 10px;
+  }
+  
+  #nexto {
+    right: 10px;
+  }
+
+  #preva {
+    left: 10px;
+  }
+  
+  #nexta {
+    right: 10px;
+  }
+
+  
+/** RODAPE**/
+
+.footer {
+	background-color: #DAC9A8;
+  display: flex;
+  justify-content: center;
+}
+
+.footer p{
+  color: black;
+  margin: 50px;
+}
+
+.footer h4{
+  margin: 50px;
+}
+
+.footer img{
+  width: 100px;
+  height: 100px;
+  margin-top: 150px;
+  margin-right: 75px;
+}
+
+.footer svg{
+  margin: 0px 5px;
+}
